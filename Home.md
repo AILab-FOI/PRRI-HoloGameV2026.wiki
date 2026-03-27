@@ -8,3 +8,31 @@ Welcome to the PRRI-HoloGameV2026 wiki!
   <li>Inačica</li>
   <li>Članovi tima: Dino Plodinec, Filip Vresk, Eugen Pletković, Marko Božić, Veno Žeželj, Jan Vrščak, Marin Savinović </li>
 <ul>
+
+## Sadržaj
+
+Automatski generiran i ažuriran.
+
+## Sažetak
+
+<ul>
+<li>Koncept igre: Visokorazinski pregled igre</li>
+<li>Jeedinstvenost: Što vašu igru čini istaknutom</li>
+<li>Ciljana publika: Za koga je ova igra?</li>
+</ul>
+
+## Igranje
+
+## Priča i okružje
+
+## Vizuali
+
+## Zvuk i glazba
+
+## Tehnički opis
+
+## Plan razvoja
+
+## Marketing i monetizacija
+
+## Dodaci
