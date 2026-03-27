@@ -1,2 +1,10 @@
 Welcome to the PRRI-HoloGameV2026 wiki!
 # GDD
+
+##Naslovna stranica
+<ul>
+  <li>Naziv igre: Protocol X</li>
+  <li>Datum: (postaviti datum)</li>
+  <li>Inačica</li>
+  <li>Članovi tima: Dino Plodinec, Filip Vresk, Eugen Pletković, Marko Božić, Veno Žeželj, Jan Vrščak, Marin Savinović </li>
+<ul>
