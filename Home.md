@@ -1,7 +1,7 @@
 Welcome to the PRRI-HoloGameV2026 wiki!
-### GDD
+ # GDD
 
- Naslovna stranica
+ ## Naslovna stranica
 <ul>
   <li>Naziv igre: Protocol X</li>
   <li>Datum: (postaviti datum)</li>
