@@ -16,9 +16,9 @@ Automatski generiran i ažuriran.
 ## Sažetak
 
 <ul>
-<li>Koncept igre: Visokorazinski pregled igre</li>
-<li>Jeedinstvenost: Što vašu igru čini istaknutom</li>
-<li>Ciljana publika: Za koga je ova igra?</li>
+    <li>Koncept igre: Visokorazinski pregled igre</li>
+    <li>Jedinstvenost: Što vašu igru čini istaknutom</li>
+    <li>Ciljana publika: Za koga je ova igra?</li>
 </ul>
 
 ## Igranje
