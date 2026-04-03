@@ -17,14 +17,14 @@ Automatski generiran i ažuriran.
 
 <ul>
     <li>Koncept igre: Visokorazinski pregled igre</li>
-    <li>Jedinstvenost: Što vašu igru čini istaknutom</li>
-    <li>Ciljana publika: Za koga je ova igra?</li>
+    <li>Jedinstvenost: Protocol x istaknutom čini zarazni gameplay i dinamična priča.</li>
+    <li>Ciljana publika: Svi ljubitelji cyberpunk žanra i retro igrica.</li>
 </ul>
 
 ## Igranje
 
 ## Priča i okružje
-
+Naš glavni lik budi se u bolnici u bućnosti. Nerazumije kako je tamo završio ni koja je godina.
 ## Vizuali
 
 ## Zvuk i glazba
