@@ -40,6 +40,6 @@ Stroj korišten za ovu igricu je HologameV, vrsta holograma koji se prikazuje ta
 Plan nam je napraviti prototip do 13.4.2026. te ga testirati i krenuti u glavnu implementaciju koja bi trebala trajati do 17.5.2026. Paralelno sa time radimo završno testiranje i objavu igrice. Na kraju imamo prezentaciju kompletne videoigre.  Rizici koje smo uočili da bi se mogli dogodit su kašnenje u razvoju, tehnički problemi prilikom izrade igrice, nedostatak resursa, nedostatak iskustva sa zadanom tehnologijom te nedostatak komunikacije između članova tima.
 
 ## Marketing i monetizacija
-
+Izrada postera, web stranice, društvene mreže, izrada dev blogova, yotube kanal
 
 ## Dodaci
